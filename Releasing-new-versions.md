@@ -60,3 +60,25 @@ sudo pbuilder --build DSC_FILE --distribution DISTRO_NAME
 
 ### Releasing build via OpenSUSE Build Service
 
+OpenSUSE build service doesn't seem to have the ability to build on-demand from GitHub. This requires using the `osc` CLI tool (https://en.opensuse.org/openSUSE:OSC#Downloading_and_installing), which is basically a worse version of git.
+
+```bash
+# list files in repo
+osc ls home:jstaf/onedriver
+
+# get status of repo (git status)
+osc status
+
+# remove old files (from "status")
+osc rm FILE
+
+# add new files
+osc add FILE
+
+# commit changes and trigger a build for all distros
+osc commit
+
+# check status in the opensuse dashboard
+```
+
+If builds fail with the error "unresolvable: have choice for ______", see: https://en.opensuse.org/openSUSE:Build_Service_Tips_and_Tricks#Expansion_errors
