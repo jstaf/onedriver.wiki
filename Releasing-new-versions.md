@@ -63,6 +63,10 @@ sudo pbuilder --build DSC_FILE --distribution DISTRO_NAME
 OpenSUSE build service doesn't seem to have the ability to build on-demand from GitHub. This requires using the `osc` CLI tool (https://en.opensuse.org/openSUSE:OSC#Downloading_and_installing), which is basically a worse version of git.
 
 ```bash
+# clean and build debian artifacts
+make clean
+make dsc
+
 # list files in repo
 osc ls home:jstaf/onedriver
 
@@ -72,7 +76,7 @@ osc status
 # remove old files (from "status")
 osc rm FILE
 
-# add new files
+# add new files (need the .debian.tar.xz .orig.tar.gz and the .dsc files)
 osc add FILE
 
 # commit changes and trigger a build for all distros
