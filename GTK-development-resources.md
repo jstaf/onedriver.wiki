@@ -6,6 +6,8 @@ Install the GTK3 dev tools with `sudo dnf install gtk3-devel`
 * `gtk3-widget-factory` - View available widgets
 * `gtk3-icon-browser` - View available icons
 
-### Tutorials
+### Tutorials & API references
 
+* GTK3 docs: https://docs.gtk.org/gtk3
+* gotk3 docs: https://pkg.go.dev/github.com/gotk3/gotk3
 * A useful guide on creating and working with various GTK widgets (even though it's in Python): https://python-gtk-3-tutorial.readthedocs.io/en/latest/index.html
