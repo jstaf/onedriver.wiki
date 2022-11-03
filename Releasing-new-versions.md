@@ -34,6 +34,10 @@ mock -r /etc/mock/DISTRO_MOCK_FILE.cfg SRPM
 * Login to COPR
 * Click "rebuild" and use tag as committish.
 
+### RPM conditional builds
+
+https://en.opensuse.org/openSUSE:Build_Service_cross_distribution_howto
+
 ## Pop!_OS/Debian/Ubuntu and variants
 
 ### Setting up pbuilder
