@@ -13,3 +13,7 @@ Either onedriver crashed or did not exit cleanly. Unmount and remount the drive 
 ## The onedriver cache (onedriver.db) takes up too much space!
 
 Delete the mountpoint and readd it in the UI. This will free up space. I am working on making this process better in the next update.
+
+## "'GLIBC_2.32' not found"
+
+If you see an error that says something like `GLIBC_#### not found`, it means you installed the wrong package for your OS. This is particularly common for Ubuntu and Debian variants: you might have installed a package intended for Ubuntu 22.10, but your OS is based on Ubuntu 22.04. Uninstall onedriver, look up what version of Ubuntu or Debian your OS is based on, and install the version of onedriver specific to your OS version.
