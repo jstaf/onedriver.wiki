@@ -62,6 +62,17 @@ make dsc
 sudo pbuilder --build DSC_FILE --distribution DISTRO_NAME
 ```
 
+### Testing the build process via osc
+
+osc is a tool you can use to build packages for any OS
+
+```bash
+make clean
+make dsc
+osc build xUbuntu_20.04 x86_64
+osc build openSUSE_Tumbleweed x86_64
+```
+
 ### Releasing build via OpenSUSE Build Service
 
 OpenSUSE build service doesn't seem to have the ability to build on-demand from GitHub. This requires using the `osc` CLI tool (https://en.opensuse.org/openSUSE:OSC#Downloading_and_installing), which is basically a worse version of git.
