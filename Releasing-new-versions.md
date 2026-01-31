@@ -46,9 +46,9 @@ pbuilder and debhelper can be installed on Fedora via DNF (Fedora is recommended
 
 ```bash
 sudo apt update
-sudo apt install golang gcc libwebkit2gtk-4.0-dev libjson-glib-dev pkg-config git \
+sudo apt install golang gcc libwebkit2gtk-4.1-dev libjson-glib-dev pkg-config git \
     rsync devscripts debhelper build-essential pbuilder
-sudo pbuilder create  # may need to add "--distribution focal" on ubuntu
+sudo pbuilder create  # may need to add "--distribution noble" on ubuntu
 ```
 
 ### Testing the build process via pbuilder
